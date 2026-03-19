@@ -18,7 +18,6 @@ public class Main {
         Path vystupni_soubor = Path.of("data", "vystupni_soubor.csv");
 
         try {
-            // Otevření BufferedWriter v try-with-resources
             try (BufferedReader reader = Files.newBufferedReader(soubor);
                  BufferedWriter writer = Files.newBufferedWriter(vystupni_soubor))
             {
@@ -71,7 +70,7 @@ public class Main {
                     /*for (String col : cols) {
                         System.out.println(col);
                     }*/
-                    writer.write(jmeno+", "+prijmeni+", "+datum+", "+telefon+", "+email);
+                    writer.write(jmeno+","+prijmeni+","+datum+","+telefon+","+email);
                     writer.newLine();
                 }
             }
